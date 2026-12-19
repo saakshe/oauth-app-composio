@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "oauth-guides", "runtimeExecutable": "npm", "runtimeArgs": ["--prefix", "oauth-guides", "run", "dev", "--", "-p", "3006"], "port": 3006 }
+  ]
+}
